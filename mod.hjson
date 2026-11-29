@@ -1,0 +1,8 @@
+displayName: "Time Control"
+name: "time-control"
+author: "LinearDzi89"
+main: "timecontrol.TimeControlMod"
+description: "Movable in-game time controls, from 1/256x to 256x speed."
+version: 1.0.0
+minGameVersion: 160.3
+java: true
